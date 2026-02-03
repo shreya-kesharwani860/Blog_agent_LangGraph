@@ -1,0 +1,20 @@
+# --- Core Orchestration ---
+langchain>=0.3.0
+langgraph>=0.2.0
+langchain-community>=0.3.0
+
+# --- LLM Providers ---
+langchain-mistralai>=0.2.0
+langchain-groq>=0.2.0
+
+# --- Search & Tools ---
+langchain-tavily>=0.1.0
+requests>=2.31.0
+
+# --- Image Generation & Processing ---
+huggingface-hub>=0.26.0
+Pillow>=10.2.0
+
+# --- Data & Environment ---
+pydantic>=2.6.0
+python-dotenv>=1.0.1

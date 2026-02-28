@@ -87,7 +87,6 @@ def extract_latest_state(current_state: Dict[str, Any], step_payload: Any) -> Di
             current_state.update(step_payload)
     return current_state
 
-
 # -----------------------------
 # Markdown renderer that supports local images
 # -----------------------------
